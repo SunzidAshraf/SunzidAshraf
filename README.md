@@ -7,9 +7,13 @@ I am a machine learning engineer and researcher in Dhaka, working on trustworthy
 ## Projects
 
 - **[Real-time video enhancer](https://github.com/SunzidAshraf/video-enhancer)**: fixes dark, noisy or flickering video as it plays, on a laptop with no graphics card. [Try the live app](https://sunzid-video-enhancer.streamlit.app/).
-- **[Research paper assistant](https://sunzidashraf.vercel.app/projects/research-paper-assistant)**: answers questions about research papers and opens the page each answer came from.
+- **[Research paper assistant](https://github.com/SunzidAshraf/paper-rag)**: finds the passages that answer your question in research papers and highlights them on the page. [Read more](https://sunzidashraf.vercel.app/projects/research-paper-assistant).
 - **[Bangla fake news detector](https://sunzidashraf.vercel.app/projects/bangla-fake-news)**: a B.Sc. thesis by a team of four, with a working Chrome extension. I was the project manager.
 - **[LaptopIQ](https://sunzidashraf.vercel.app/projects/laptopiq)** (in progress): a laptop search assistant. The checked database of 8,462 laptops is built, and search comes next.
+
+## Tools
+
+Python, OpenCV, Streamlit, Next.js, SQL, Apache Spark and Git.
 
 ## Research
 
