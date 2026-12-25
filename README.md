@@ -1,6 +1,6 @@
 # Sunzid Ashraf Mahi
 
-I am a machine learning engineer and researcher in Dhaka, working on trustworthy AI. I am an M.Sc. student in Data Science at BRAC University, starting in January 2027.
+I am a machine learning engineer and researcher in Dhaka, working on trustworthy AI. I am an M.Sc. student in CSE (Data Science) at BRAC University, starting in January 2027.
 
 **[Portfolio](https://sunzidashraf.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/sunzid-ashraf)** · **[Email](mailto:sunzidashraf@gmail.com)**
 
