@@ -12,9 +12,11 @@ I am a machine learning engineer and researcher in Dhaka, working on trustworthy
 - **[Bangla fake news detector](https://sunzidashraf.vercel.app/projects/bangla-fake-news)**: a B.Sc. thesis by a team of four, with a working Chrome extension. I was the project manager.
 - **[LaptopIQ](https://github.com/SunzidAshraf/laptopiq)**: a chatbot that helps you choose a laptop. Describe what you need, and it searches 8,462 laptops and shows its reasons. There is no live app yet. [Read more](https://sunzidashraf.vercel.app/projects/laptopiq).
 
+For my own use, I also have [MyGym Tracker](https://github.com/SunzidAshraf/mygym-tracker), a small gym journal that works offline.
+
 ## Tools
 
-Python, OpenCV, FastAPI, Streamlit, React, Next.js, SQL, Apache Spark and Git.
+Python, OpenCV, FastAPI, Streamlit, React, Next.js, SQL, Apache Spark, PyTorch and Git.
 
 ## Research
 
