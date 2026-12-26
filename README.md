@@ -11,12 +11,11 @@ I am a machine learning engineer and researcher in Dhaka, working on trustworthy
 - **[Bangladesh election 2026 analysis](https://github.com/SunzidAshraf/bangladesh-election-2026)**: compares votes, census and referendum data seat by seat with Apache Spark, with a map of all 300 seats. It started as a team project; I continued it alone and built the dashboard. [Open the live dashboard](https://bangladesh-election-2026.streamlit.app/) or [read the report](https://github.com/SunzidAshraf/bangladesh-election-2026/blob/main/report/Bangladesh_Election_2026_Report.pdf).
 - **[Bangla fake news detector](https://sunzidashraf.vercel.app/projects/bangla-fake-news)**: a B.Sc. thesis by a team of four, with a working Chrome extension. I was the project manager.
 - **[LaptopIQ](https://github.com/SunzidAshraf/laptopiq)**: a chatbot that helps you choose a laptop. Describe what you need, and it searches 8,462 laptops and shows its reasons. [Try the live app](https://laptopiq-demo.onrender.com/).
-
-For my own use, I also have [MyGym Tracker](https://github.com/SunzidAshraf/mygym-tracker), a small gym journal that works offline.
+- **[Outlift](https://github.com/SunzidAshraf/mygym-tracker)**: a free gym journal app that works with no signal and keeps your data on your own device. [Open or install the app](https://sunzidashraf.github.io/mygym-tracker/).
 
 ## Tools
 
-Python, OpenCV, FastAPI, Streamlit, React, Next.js, SQL, Apache Spark, PyTorch and Git.
+Python, OpenCV, FastAPI, Streamlit, React, TypeScript, Next.js, SQL, Apache Spark, PyTorch and Git.
 
 ## Research
 
