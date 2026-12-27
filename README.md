@@ -14,8 +14,8 @@ I am a machine learning engineer and researcher in Dhaka, working on trustworthy
 
 ## My apps
 
-- **[Outlift](https://github.com/SunzidAshraf/mygym-tracker)**: a free gym journal app that works with no signal and keeps your data on your own device. [Open or install the app](https://sunzidashraf.github.io/mygym-tracker/).
-- **[UpGrade](https://github.com/SunzidAshraf/upgrade)**: a free planner for students, with classes, research, exams, marks and tuition in one place. It also plans a semester by finding courses that fit together. It works with no signal and needs no account. [Open the web app](https://sunzidashraf.github.io/upgrade/) or [download it for Android](https://github.com/SunzidAshraf/upgrade/releases/latest).
+- **[Outlift](https://github.com/SunzidAshraf/mygym-tracker)**: a free gym journal app that works with no signal and keeps your data on your own device. It tracks workouts and personal records, with an activity heatmap and monthly reports. [Open or install the app](https://sunzidashraf.github.io/mygym-tracker/).
+- **[UpGrade](https://github.com/SunzidAshraf/upgrade)**: a free planner for students, with classes, research, exams, marks and tuition in one place. It also finds courses that fit together and plans the whole degree. It works with no signal and needs no account. [Open the web app](https://sunzidashraf.github.io/upgrade/) or [download it for Android](https://github.com/SunzidAshraf/upgrade/releases/latest).
 
 ## Tools
 
