@@ -21,6 +21,8 @@ I am a machine learning engineer and researcher in Dhaka, working on trustworthy
 
 Python, OpenCV, FastAPI, Streamlit, React, TypeScript, Next.js, SQL, Apache Spark, PyTorch and Git.
 
+**Languages:** Bangla (native) and English (professional). My B.Sc. was taught in English.
+
 ## Research
 
 I am interested in how people decide what to trust, and how software can help them decide well. My current work covers scam warnings, learning from few labels, and faster models for Bangla news. [Read more](https://sunzidashraf.vercel.app/#research).
