@@ -8,6 +8,7 @@ I am a machine learning engineer and researcher in Dhaka, working on trustworthy
 
 - **[Real-time video enhancer](https://github.com/SunzidAshraf/video-enhancer)**: fixes dark, noisy or flickering video as it plays, on a laptop with no graphics card. [Try the live app](https://sunzid-video-enhancer.streamlit.app/).
 - **[Research paper assistant](https://github.com/SunzidAshraf/paper-rag)**: answers questions about research papers and highlights the page each answer came from. [Try the live app](https://sunzidashraf-paper-rag-appapp-krshrb.streamlit.app/).
+- **[mixtraff](https://github.com/SunzidAshraf/mixtraff)**: finds, follows and counts vehicles in the mixed traffic of Bangladesh, such as rickshaws, CNGs and buses. In three short clips it counted 71 of 79 vehicles, with 4 extra counts. [Try it in Colab](https://colab.research.google.com/github/SunzidAshraf/mixtraff/blob/main/demo/mixtraff_demo.ipynb).
 - **[Bangladesh election 2026 analysis](https://github.com/SunzidAshraf/bangladesh-election-2026)**: compares votes, census and referendum data seat by seat with Apache Spark, with a map of all 300 seats. It started as a team project; I continued it alone and built the dashboard. [Open the live dashboard](https://bangladesh-election-2026.streamlit.app/) or [read the report](https://github.com/SunzidAshraf/bangladesh-election-2026/blob/main/report/Bangladesh_Election_2026_Report.pdf).
 - **[Bangla fake news detector](https://sunzidashraf.vercel.app/projects/bangla-fake-news)**: a B.Sc. thesis by a team of four, with a working Chrome extension. I was the project manager.
 - **[LaptopIQ](https://github.com/SunzidAshraf/laptopiq)**: a chatbot that helps you choose a laptop. Describe what you need, and it searches 8,462 laptops and shows its reasons. [Try the live app](https://laptopiq-demo.onrender.com/).
@@ -19,7 +20,7 @@ I am a machine learning engineer and researcher in Dhaka, working on trustworthy
 
 ## Tools
 
-Python, OpenCV, FastAPI, Streamlit, React, TypeScript, Next.js, SQL, Apache Spark, PyTorch and Git.
+Python, OpenCV, FastAPI, Streamlit, React, TypeScript, Next.js, SQL, Apache Spark, PyTorch, YOLO and Git.
 
 **Languages:** Bangla (native) and English (professional). My B.Sc. was taught in English.
 
